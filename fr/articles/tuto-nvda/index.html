@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="no-js" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <title>Tester l’accessibilité d’un site web avec NVDA - Recommandations accessibilité numérique Orange</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="google-site-verification" content="l2y2kYf6v887K8NW7L41pN29ueW0w5P02MJrUiP2JoA" />
+    
+    <meta name="description" content="Apprenez à utiliser NVDA pour tester l’accessibilité d’un site web grâce à 8 vidéos pratiques">
+    
+    <link rel="preconnect" href="https://code.jquery.com" crossorigin="anonymous">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous">
+    <link rel="preload" href="/assets/fonts/HelvNeue55_W1G.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="/assets/fonts/HelvNeue75_W1G.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="alternate" type="application/rss+xml" title="Recommandations accessibilité Orange - Français" href="/feed-fr.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Orange digital accessibility guidelines - English" href="/feed-en.xml" />
+    
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
+    <link rel="icon" href="/assets/images/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/assets/images/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="mask-icon" href="/assets/images/safari-pinned-tab.svg" color="#563d7c">
+    <link rel="icon" href="/assets/images/favicon.ico">
+    
+    <link href="https://cdn.jsdelivr.net/npm/boosted@5.3.8/dist/css/boosted.min.css" rel="stylesheet" integrity="sha384-kwpgedOHSHo219WTezLqyMOgCWremFb5TML711U5X8c4TJMMBAyhHFf2gNv78IpY" crossorigin="anonymous">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.1.1/build/styles/a11y-light.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/assets/tarteaucitron-boosted.css"><link rel="stylesheet" href="/assets/able-player/ableplayer.min.css"></head>
+  <body data-bs-spy="scroll" data-bs-offset="130" data-bs-target="#toc" style="position:relative;">
+    
+
+<header role="banner">
+  <nav class="navbar navbar-expand-md supra" aria-label="Liens d&#39;évitements - Changement de langue" data-bs-theme="dark">
+   <div class="container-md">
+      <ul id="avoidanceLinks" class="navbar-nav me-auto"><li class="nav-item">
+      <a href="#main-menu" class="nav-link">Aller au menu</a>
+    </li><li class="nav-item">
+      <a href="#main-content" class="nav-link">Aller au contenu</a>
+    </li><li class="nav-item hidden-if-no-js">
+      <a href="#search-input" class="nav-link">Aller à la recherche</a>
+    </li><li class="nav-item">
+      <a href="#footer" class="nav-link">Aller au pied de page</a>
+    </li></ul>
+
+      <ul class="navbar-nav">
+      <li class="nav-item">
+        <a href="/en/" class="nav-link" lang="en">
+        English
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="/fr/" class="nav-link active" aria-current="true" lang="fr">
+        Français
+        </a>
+      </li></ul>
+    </div>
+  </nav>
+
+  
+
+<div class="navbar navbar-expand-md" data-bs-theme="dark">
+  <nav id="main-menu" class="container-lg justify-content-md-start align-items-center" role="navigation" aria-label="Navigation principale" tabindex="-1">
+    <a href="/fr/" class="navbar-brand flex-grow-1 flex-md-grow-0" title="Orange, aller à l’accueil">
+      <img src="/assets/images/orange-logo.svg" alt="Orange, aller à l’accueil" width="50" height="50">
+    </a>
+
+    <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu-list" aria-controls="main-menu-list" aria-expanded="false" aria-label="Menu de navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse me-auto" id="main-menu-list">
+      <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a href="/fr/" class="nav-link">
+  Accueil
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/cadrage/" class="nav-link">
+  Cadrage
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/web/" class="nav-link">
+  Web
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/mobile/android/" class="nav-link">
+  Android
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/mobile/ios/" class="nav-link">
+  iOS
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/contenu-et-communication/" class="nav-link">
+  Contenu et communication
+</a>
+            </li>
+            <li class="nav-item">
+              <a href="/fr/articles/" class="nav-link active d-inline-block" aria-current="true">
+  Articles
+</a>
+            </li><li class="nav-item d-md-none">
+  <span class="visually-hidden">Changement de langue</span>
+  <ul class="d-flex list-inline">
+      <li class="list-inline-item flex-grow-1">
+        <a href="/en/" class="nav-link" lang="en">
+        English
+        </a>
+      </li>
+      <li class="list-inline-item flex-grow-1">
+        <a href="/fr/" class="nav-link active d-inline-block" aria-current="true" lang="fr">
+        Français
+        </a>
+      </li></ul>
+</li>
+      </ul>
+    </div>
+
+    <div id="search-input" tabindex="-1"></div>
+
+  </nav>
+</div>
+
+  
+</header>
+    <div class="container-lg pt-2">
+      
+      
+        
+
+<nav role="navigation" aria-labelledby="breadcrumb-label">
+  <p id="breadcrumb-label" class="visually-hidden">Vous êtes ici</p>
+  <ol class="breadcrumb">
+      
+        <li class="breadcrumb-item d-none d-sm-flex">
+          <a class="breadcrumb-focus" href="/fr/">Accueil</a>
+        </li>
+      
+      
+        <li class="breadcrumb-item">
+          <a class="breadcrumb-focus" href="/fr/articles/">Articles</a>
+        </li>
+      
+      
+        <li class="breadcrumb-item d-none d-sm-flex" aria-current="page">
+          Tester l’accessibilité d’un site web avec NVDA
+        </li>
+      </ol>
+</nav>
+
+      
+      <div class="MobileDropdownNavigationContainer d-flex flex-column flex-sm-row justify-content-between">
+        
+        
+          <nav id="mobile-toc" class="dropdown d-md-none" role="navigation" aria-labelledby="mobile-toc-dropdown-handler">
+      <button type="button" class="btn btn-outline-secondary dropdown-toggle" id="mobile-toc-dropdown-handler" data-bs-toggle="dropdown" aria-expanded="false">
+        Sur cette page
+      </button>
+      <div class="dropdown-menu dropdown-menu-right"><a href="#pourquoi-utiliser-nvda-pour-tester-un-site-web" class="dropdown-item text-wrap">Pourquoi utiliser NVDA pour tester un site web ?</a><a href="#avant-de-commencer" class="dropdown-item text-wrap">Avant de commencer</a><a href="#le-parcours-video" class="dropdown-item text-wrap">Le parcours vidéo</a><a href="#video-1-installer-nvda" class="dropdown-item text-wrap">Vidéo 1 - Installer NVDA</a><a href="#regarder-la-video-1-installer-nvda" class="dropdown-item text-wrap">Regarder la vidéo 1 : Installer NVDA</a><a href="#video-2-configurer-nvda-pour-faciliter-les-tests" class="dropdown-item text-wrap">Vidéo 2 - Configurer NVDA pour faciliter les tests</a><a href="#regarder-la-video-2-configurer-nvda" class="dropdown-item text-wrap">Regarder la vidéo 2 : Configurer NVDA</a><a href="#video-3-naviguer-dans-une-page-web-avec-le-clavier" class="dropdown-item text-wrap">Vidéo 3 - Naviguer dans une page web avec le clavier</a><a href="#regarder-la-video-3-naviguer-au-clavier-avec-nvda" class="dropdown-item text-wrap">Regarder la vidéo 3 : Naviguer au clavier avec NVDA</a><a href="#video-4-examiner-la-structure-dune-page-avec-la-liste-delements" class="dropdown-item text-wrap">Vidéo 4 - Examiner la structure d’une page avec la liste d’éléments</a><a href="#regarder-la-video-4-utiliser-la-liste-delements-de-nvda" class="dropdown-item text-wrap">Regarder la vidéo 4 : Utiliser la liste d’éléments de NVDA</a><a href="#video-5-tester-les-champs-de-formulaire" class="dropdown-item text-wrap">Vidéo 5 - Tester les champs de formulaire</a><a href="#regarder-la-video-5-tester-les-champs-de-formulaire" class="dropdown-item text-wrap">Regarder la vidéo 5 : Tester les champs de formulaire</a><a href="#video-6-verifier-le-nom-accessible-des-liens-et-des-boutons" class="dropdown-item text-wrap">Vidéo 6 - Vérifier le nom accessible des liens et des boutons</a><a href="#regarder-la-video-6-verifier-les-noms-accessibles-des-liens-et-boutons" class="dropdown-item text-wrap">Regarder la vidéo 6 : Vérifier les noms accessibles des liens et boutons</a><a href="#video-7-controler-les-alternatives-textuelles-des-images" class="dropdown-item text-wrap">Vidéo 7 - Contrôler les alternatives textuelles des images</a><a href="#regarder-la-video-7-tester-les-alternatives-textuelles-des-images" class="dropdown-item text-wrap">Regarder la vidéo 7 : Tester les alternatives textuelles des images</a><a href="#video-8-verifier-les-messages-et-les-changements-detat" class="dropdown-item text-wrap">Vidéo 8 — Vérifier les messages et les changements d’état</a><a href="#regarder-la-video-8-tester-les-messages-et-changements-detat" class="dropdown-item text-wrap">Regarder la vidéo 8 : Tester les messages et changements d’état</a><a href="#comment-utiliser-ces-videos-dans-un-audit" class="dropdown-item text-wrap">Comment utiliser ces vidéos dans un audit ?</a><a href="#pour-aller-plus-loin" class="dropdown-item text-wrap">Pour aller plus loin</a></div>
+    </nav>
+        
+      </div>
+    </div>
+    
+  <div class="container-lg pt-4">
+      <div class="row">
+        
+        <main id="main-content" class="col-md-9" role="main" tabindex="-1">
+          
+            <h1>Tester l’accessibilité d’un site web avec NVDA</h1>
+            
+              <span class="visually-hidden" id="filters_label">
+                Thématiques associées :
+              </span>
+              <ul class="list-inline mb-1" aria-labelledby="filters_label"><li class="list-inline-item"><span class="tagType d-inline-block" data-tag="web">Web</span></li>
+              <li class="list-inline-item"><span class="tagType d-inline-block" data-tag="beginner">Débutant</span></li>
+              </ul>
+            
+            
+            
+
+            <p class="text-muted mb-0">
+              <span class="visually-hidden">Date de parution</span>
+              <time datetime="2026-12-07T00:00:00.000Z">
+                07 décembre 2026
+              </time>
+            </p>
+
+            
+          
+          <div class="mt-4">
+          <style>
+  .able-wrapper + h3 {
+    margin-top: 1rem;
+  }
+</style>
+<h1>Tester l’accessibilité d’un site web avec NVDA : un parcours en 8 vidéos</h1>
+<h2 id="pourquoi-utiliser-nvda-pour-tester-un-site-web" tabindex="-1" class="h2-focus">Pourquoi utiliser NVDA pour tester un site web ? <a class="header-anchor" href="#pourquoi-utiliser-nvda-pour-tester-un-site-web" id="heading-566" aria-labelledby="heading-566">#</a></h2>
+<p>NVDA (<em><span lang="en">NonVisual Desktop Access</span></em>) est un lecteur d’écran gratuit et libre, disponible pour Windows. Il permet notamment de parcourir une page web et de restituer vocalement les contenus, les noms et rôles des composants, ainsi que certaines informations sur leur état.</p>
+<p>Pour un auditeur ou une auditrice en accessibilité numérique, NVDA constitue un outil de test précieux : il aide à vérifier ce qu’une personne utilisant un lecteur d’écran peut percevoir et les interactions qu’elle peut réaliser sur un site. Un bouton est-il correctement annoncé ? Un champ de formulaire possède-t-il un nom accessible et pertinent ? Un message d’erreur est-il restitué ?</p>
+<p><strong>L’objectif de ce parcours n’est pas d’apprendre à utiliser NVDA au quotidien en tant que personne aveugle ou malvoyante</strong>,  mais il est de présenter les fonctionnalités utiles aux professionnels qui souhaitent compléter leurs vérifications d’accessibilité par des tests avec un lecteur d’écran.</p>
+<p>Ces tests ne remplacent ni l’analyse du code, ni les autres contrôles d’accessibilité, ni les tests réalisés avec des personnes en situation de handicap. Ils permettent toutefois de repérer des problèmes qui peuvent passer inaperçus lors d’une vérification purement visuelle.</p>
+<h2 id="avant-de-commencer" tabindex="-1" class="h2-focus">Avant de commencer <a class="header-anchor" href="#avant-de-commencer" id="heading-567" aria-labelledby="heading-567">#</a></h2>
+<p>Vous aurez besoin d’un ordinateur sous Windows, de NVDA et d’un navigateur web. Les vidéos suivent une progression : les deux premières préparent l’outil, puis les suivantes montrent comment l’utiliser pour examiner différents aspects d’une page.</p>
+<p>Dans les raccourcis présentés, la touche <code>NVDA</code> désigne généralement <kbd>Inser</kbd> ou <kbd>Verr. maj</kbd>, selon la configuration du lecteur d’écran. L’interface et certains réglages peuvent avoir évolué depuis l’enregistrement des vidéos : pour les instructions les plus récentes, consultez le <a href="https://www.nvda.fr/doc/userGuide.html">guide d’utilisation officiel de NVDA en français</a>.</p>
+<p>Les vidéos ont été tournées il y a quelques mois. Certaines informations ou fonctionnalités de NVDA ont donc pu évoluer ou être mises à jour.</p>
+<h2 id="le-parcours-video" tabindex="-1" class="h2-focus">Le parcours vidéo <a class="header-anchor" href="#le-parcours-video" id="heading-568" aria-labelledby="heading-568">#</a></h2>
+<h3 id="video-1-installer-nvda" tabindex="-1">Vidéo 1 - Installer NVDA <a class="header-anchor" href="#video-1-installer-nvda" id="heading-569" aria-labelledby="heading-569">#</a></h3>
+<p>Cette première vidéo accompagne les premiers pas : téléchargement, installation et démarrage du lecteur d’écran. Elle montre également comment éviter son lancement automatique à l’ouverture de la session Windows, une option qui n’est pas toujours utile sur un poste principalement dédié aux tests.</p>
+<p>Une fois NVDA installé, vous pouvez le lancer avec le raccourci <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>, lorsque celui-ci est disponible sur votre configuration.</p>
+<p>Pour obtenir la version la plus récente du logiciel, utilisez la <a href="https://www.nvaccess.org/download/" hreflang="en">page de téléchargement de NV Access (en)</a>. La démonstration vidéo peut présenter des écrans différents de ceux de la version que vous installez.</p>
+<h4 id="regarder-la-video-1-installer-nvda" tabindex="-1">Regarder la vidéo 1 : Installer NVDA <a class="header-anchor" href="#regarder-la-video-1-installer-nvda" id="heading-570" aria-labelledby="heading-570">#</a></h4>
+<video id="nvda-video-1" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_01_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_01_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-2-configurer-nvda-pour-faciliter-les-tests" tabindex="-1">Vidéo 2 - Configurer NVDA pour faciliter les tests <a class="header-anchor" href="#video-2-configurer-nvda-pour-faciliter-les-tests" id="heading-571" aria-labelledby="heading-571">#</a></h3>
+<p>Avant d’auditer une page, quelques réglages rendent NVDA plus confortable à utiliser. La vidéo présente les paramètres de parole, notamment le choix de la voix, la vitesse de lecture et le volume. Elle montre aussi comment adapter l’écho clavier pendant la saisie.</p>
+<p>Elle s’intéresse surtout à la <strong>mise en évidence visuelle</strong>, qui permet de suivre plus facilement les positions du focus et du curseur de navigation à l’écran. Cette fonctionnalité est particulièrement utile lorsqu’on découvre le fonctionnement d’un lecteur d’écran et que l’on souhaite comparer ce qui est affiché à ce qui est annoncé.</p>
+<p>Vous apprendrez à accéder aux paramètres depuis le menu NVDA, ouvert avec <code>NVDA</code> + <kbd>N</kbd>.</p>
+<h4 id="regarder-la-video-2-configurer-nvda" tabindex="-1">Regarder la vidéo 2 : Configurer NVDA <a class="header-anchor" href="#regarder-la-video-2-configurer-nvda" id="heading-572" aria-labelledby="heading-572">#</a></h4>
+<video id="nvda-video-2" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_02_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_02_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-3-naviguer-dans-une-page-web-avec-le-clavier" tabindex="-1">Vidéo 3 - Naviguer dans une page web avec le clavier <a class="header-anchor" href="#video-3-naviguer-dans-une-page-web-avec-le-clavier" id="heading-573" aria-labelledby="heading-573">#</a></h3>
+<p>Pour tester un site avec NVDA, il faut distinguer la navigation habituelle au clavier de la lecture propre au lecteur d’écran. Cette vidéo présente les déplacements avec <kbd>Tab</kbd> et <kbd>Maj</kbd> + <kbd>Tab</kbd>, la lecture avec les flèches ainsi que les raccourcis permettant d’atteindre directement certains éléments.</p>
+<p>En mode navigation, les touches <kbd>H</kbd>, <kbd>K</kbd> et <kbd>B</kbd> permettent par exemple d’accéder respectivement aux titres, aux liens et aux boutons. Vous découvrirez aussi la différence entre le <strong>mode navigation</strong>, utilisé pour parcourir les contenus, et le <strong>mode formulaire (focus)</strong>, qui permet notamment de saisir du texte dans un champ.</p>
+<p>La vidéo introduit enfin la <em>visionneuse de parole</em>. Cet outil affiche sous forme de texte ce que NVDA prononce : un complément pratique pour analyser précisément une annonce.</p>
+<p><strong>À vérifier lors d’un test :</strong> peut-on parcourir les informations, retrouver les éléments interactifs et les utiliser au clavier de manière cohérente ?</p>
+<h4 id="regarder-la-video-3-naviguer-au-clavier-avec-nvda" tabindex="-1">Regarder la vidéo 3 : Naviguer au clavier avec NVDA <a class="header-anchor" href="#regarder-la-video-3-naviguer-au-clavier-avec-nvda" id="heading-574" aria-labelledby="heading-574">#</a></h4>
+<video id="nvda-video-3" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_03_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_03_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-4-examiner-la-structure-dune-page-avec-la-liste-delements" tabindex="-1">Vidéo 4 - Examiner la structure d’une page avec la liste d’éléments <a class="header-anchor" href="#video-4-examiner-la-structure-dune-page-avec-la-liste-delements" id="heading-575" aria-labelledby="heading-575">#</a></h3>
+<p>Une page peut sembler bien organisée visuellement tout en présentant une structure difficile à comprendre avec un lecteur d’écran. La <strong>liste d’éléments</strong>, accessible avec <code>NVDA</code> + <kbd>F7</kbd>, permet d’examiner différents éléments reconnus par NVDA : titres, liens, boutons, champs de formulaire et régions de la page.</p>
+<p>La vidéo propose plusieurs vérifications concrètes : comparer les titres visibles avec les titres détectés, observer leur hiérarchie, vérifier qu’un lien est annoncé comme un lien et qu’un bouton est reconnu comme un bouton, ou encore examiner les régions utilisées pour structurer le contenu.</p>
+<p><strong>À vérifier lors d’un test :</strong> les rôles et la structure restitués par NVDA correspondent-ils à la fonction réelle des éléments et à l’organisation de la page ?</p>
+<h4 id="regarder-la-video-4-utiliser-la-liste-delements-de-nvda" tabindex="-1">Regarder la vidéo 4 : Utiliser la liste d’éléments de NVDA <a class="header-anchor" href="#regarder-la-video-4-utiliser-la-liste-delements-de-nvda" id="heading-576" aria-labelledby="heading-576">#</a></h4>
+<video id="nvda-video-4" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_04_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_04_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-5-tester-les-champs-de-formulaire" tabindex="-1">Vidéo 5 - Tester les champs de formulaire <a class="header-anchor" href="#video-5-tester-les-champs-de-formulaire" id="heading-577" aria-labelledby="heading-577">#</a></h3>
+<p>Pour remplir un formulaire, une personne utilisant un lecteur d’écran doit pouvoir comprendre la fonction de chaque champ et les informations attendues. Cette vidéo montre comment vérifier la restitution du <strong>nom accessible</strong> de chaque champ, de ses consignes et de son caractère obligatoire lorsqu’il est requis.</p>
+<p>Les exemples mettent en évidence deux problèmes fréquents : un champ identifié visuellement comme obligatoire, mais dont l’obligation n’est pas annoncée ; et un champ dont NVDA ne restitue que le texte d’exemple (<em>placeholder</em>), faute d’association correcte avec son libellé visible.</p>
+<p>La vidéo aborde également les informations d’autocomplétion associées à certains champs de données personnelles.</p>
+<p><strong>À vérifier lors d’un test :</strong> sans se fier uniquement à l’affichage, comprend-on ce qu’il faut saisir, quels champs sont obligatoires et quelles aides à la saisie sont disponibles ?</p>
+<h4 id="regarder-la-video-5-tester-les-champs-de-formulaire" tabindex="-1">Regarder la vidéo 5 : Tester les champs de formulaire <a class="header-anchor" href="#regarder-la-video-5-tester-les-champs-de-formulaire" id="heading-578" aria-labelledby="heading-578">#</a></h4>
+<video id="nvda-video-5" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_05_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_05_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-6-verifier-le-nom-accessible-des-liens-et-des-boutons" tabindex="-1">Vidéo 6 - Vérifier le nom accessible des liens et des boutons <a class="header-anchor" href="#video-6-verifier-le-nom-accessible-des-liens-et-des-boutons" id="heading-579" aria-labelledby="heading-579">#</a></h3>
+<p>Le texte visible sur un lien ou un bouton n’est pas toujours identique à son <strong>nom accessible</strong>, c’est-à-dire au nom restitué par le lecteur d’écran. Ce nom doit permettre de comprendre la fonction de l’élément.</p>
+<p>La vidéo montre comment des liens intitulés « Voir plus » peuvent disposer de noms accessibles plus explicites afin de distinguer leurs destinations. Elle présente également un sélecteur de langue : deux composants qui se ressemblent visuellement peuvent être annoncés différemment selon leur nom et leur rôle dans le code.</p>
+<p>La liste d’éléments de NVDA est réutilisée pour contrôler ces informations plus facilement.</p>
+<p><strong>À vérifier lors d’un test :</strong> chaque lien ou bouton est-il identifiable, correctement annoncé et compréhensible, dans leurs contextes pour les liens ? Leurs rôles correspondent-ils à l’action attendue ?</p>
+<h4 id="regarder-la-video-6-verifier-les-noms-accessibles-des-liens-et-boutons" tabindex="-1">Regarder la vidéo 6 : Vérifier les noms accessibles des liens et boutons <a class="header-anchor" href="#regarder-la-video-6-verifier-les-noms-accessibles-des-liens-et-boutons" id="heading-580" aria-labelledby="heading-580">#</a></h4>
+<video id="nvda-video-6" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_06_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_06_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-7-controler-les-alternatives-textuelles-des-images" tabindex="-1">Vidéo 7 - Contrôler les alternatives textuelles des images <a class="header-anchor" href="#video-7-controler-les-alternatives-textuelles-des-images" id="heading-581" aria-labelledby="heading-581">#</a></h3>
+<p>Toutes les images n’ont pas la même fonction. Certaines décorent la page ; d’autres transmettent une information, présentent du texte ou servent de lien. La manière dont elles sont restituées par NVDA doit tenir compte de cette différence.</p>
+<p>La vidéo examine quatre situations :</p>
+<ul>
+<li><strong>Image décorative :</strong> elle ne doit pas ajouter d’annonce inutile à la lecture.</li>
+<li><strong>Image informative :</strong> l’information nécessaire à sa compréhension doit être disponible.</li>
+<li><strong>Image contenant du texte :</strong> le contenu utile du texte visible doit être restitué.</li>
+<li><strong>Image utilisée comme lien :</strong> l’utilisateur doit comprendre la destination ou la fonction du lien.</li>
+</ul>
+<p>Les démonstrations montrent notamment un visuel de produit, une promotion et une icône de réseau social.</p>
+<p><strong>À vérifier lors d’un test :</strong> les informations transmises par les images sont-elles accessibles, sans descriptions superflues ou trompeuses ?</p>
+<h4 id="regarder-la-video-7-tester-les-alternatives-textuelles-des-images" tabindex="-1">Regarder la vidéo 7 : Tester les alternatives textuelles des images <a class="header-anchor" href="#regarder-la-video-7-tester-les-alternatives-textuelles-des-images" id="heading-582" aria-labelledby="heading-582">#</a></h4>
+<video id="nvda-video-7" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_07_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_07_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h3 id="video-8-verifier-les-messages-et-les-changements-detat" tabindex="-1">Vidéo 8 — Vérifier les messages et les changements d’état <a class="header-anchor" href="#video-8-verifier-les-messages-et-les-changements-detat" id="heading-583" aria-labelledby="heading-583">#</a></h3>
+<p>Certains éléments d’une page changent après une action : une recherche affiche des résultats, un article est ajouté au panier, une case est cochée ou un message d’erreur apparaît. Ces changements doivent pouvoir être compris par une personne utilisant un lecteur d’écran.</p>
+<p>Cette dernière vidéo présente la restitution des résultats de recherche, des confirmations d’action et des erreurs de saisie. Elle examine également l’annonce de l’état des composants interactifs, par exemple un menu déplié ou replié et une case cochée ou non cochée.</p>
+<p>Un point important consiste à distinguer <strong>l’état d’un composant</strong>, annoncé lorsqu’on interagit avec lui, d’un <strong>message dynamique</strong>, qui peut devoir être annoncé sans que l’utilisateur ne déplace son curseur de lecture ou son focus.</p>
+<p><strong>À vérifier lors d’un test :</strong> l’utilisateur reçoit-il l’information nécessaire pour comprendre le résultat de son action, au bon moment et sans déplacement de focus injustifié ?</p>
+<h4 id="regarder-la-video-8-tester-les-messages-et-changements-detat" tabindex="-1">Regarder la vidéo 8 : Tester les messages et changements d’état <a class="header-anchor" href="#regarder-la-video-8-tester-les-messages-et-changements-detat" id="heading-584" aria-labelledby="heading-584">#</a></h4>
+<video id="nvda-video-8" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+  <source src="/fr/articles/videos/20251205_partie_08_reencode.mp4" type="video/mp4">
+  <track kind="captions" src="/fr/articles/videos/20251205_partie_08_fr.vtt" srclang="fr" label="Français" default>
+</video>
+<h2 id="comment-utiliser-ces-videos-dans-un-audit" tabindex="-1" class="h2-focus">Comment utiliser ces vidéos dans un audit ? <a class="header-anchor" href="#comment-utiliser-ces-videos-dans-un-audit" id="heading-585" aria-labelledby="heading-585">#</a></h2>
+<p>Ce parcours peut être suivi dans l’ordre pour découvrir NVDA ou consulté ponctuellement selon les composants à vérifier. Pendant vos tests, comparez les informations visuelles avec celles restituées par le lecteur d’écran, puis essayez de réaliser les mêmes actions sans souris.</p>
+<p>Lorsque vous repérez un écart, documentez l’élément concerné, la manipulation effectuée, le résultat attendu et ce qui a réellement été annoncé. Précisez aussi les versions de NVDA et du navigateur utilisés : la restitution peut varier selon l’environnement technique.</p>
+<p><strong>Un test avec NVDA ne permet pas, à lui seul, de conclure qu’un site est accessible ou conforme.</strong> Il complète les contrôles techniques et fonctionnels et aide à mieux comprendre les difficultés rencontrées lors de l’utilisation d’un lecteur d’écran.</p>
+<h2 id="pour-aller-plus-loin" tabindex="-1" class="h2-focus">Pour aller plus loin <a class="header-anchor" href="#pour-aller-plus-loin" id="heading-586" aria-labelledby="heading-586">#</a></h2>
+<p>Pour approfondir les raccourcis et les fonctionnalités présentés dans les vidéos, consultez le <a href="https://www.nvda.fr/doc/userGuide.html">guide de l’utilisateur de NVDA</a> ainsi que le <a href="https://www.nvda.fr/doc/keyCommands.html">résumé des commandes de NVDA</a>.</p>
+<p>Vous pouvez également retrouver d’autres conseils pratiques dans les <a href="https://a11y-guidelines-orange.netlify.app/fr/web/outils/methodes-et-outils-de-test/navigation-lecteur-ecran/">recommandations Orange sur la navigation à l’aide d’un lecteur d’écran</a>.</p>
+
+          </div>
+        </main>
+        
+          <div class="col-md-3">
+            <div class="StickySideNavigation">
+              <nav id="toc" class="bg-200 p-3 d-none d-md-block" role="navigation" aria-labelledby="toc-title">
+      <h2 id="toc-title">Sur cette page</h2>
+      <ul class="nav flex-column"><li class="nav-item position-relative">
+            <a href="#pourquoi-utiliser-nvda-pour-tester-un-site-web" class="nav-link text-muted">Pourquoi utiliser NVDA pour tester un site web ?</a></li><li class="nav-item position-relative">
+            <a href="#avant-de-commencer" class="nav-link text-muted">Avant de commencer</a></li><li class="nav-item position-relative">
+            <a href="#le-parcours-video" class="nav-link text-muted">Le parcours vidéo</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#video-1-installer-nvda" class="nav-link text-muted">Vidéo 1 - Installer NVDA</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-1-installer-nvda" class="nav-link text-muted">Regarder la vidéo 1 : Installer NVDA</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-2-configurer-nvda-pour-faciliter-les-tests" class="nav-link text-muted">Vidéo 2 - Configurer NVDA pour faciliter les tests</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-2-configurer-nvda" class="nav-link text-muted">Regarder la vidéo 2 : Configurer NVDA</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-3-naviguer-dans-une-page-web-avec-le-clavier" class="nav-link text-muted">Vidéo 3 - Naviguer dans une page web avec le clavier</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-3-naviguer-au-clavier-avec-nvda" class="nav-link text-muted">Regarder la vidéo 3 : Naviguer au clavier avec NVDA</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-4-examiner-la-structure-dune-page-avec-la-liste-delements" class="nav-link text-muted">Vidéo 4 - Examiner la structure d’une page avec la liste d’éléments</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-4-utiliser-la-liste-delements-de-nvda" class="nav-link text-muted">Regarder la vidéo 4 : Utiliser la liste d’éléments de NVDA</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-5-tester-les-champs-de-formulaire" class="nav-link text-muted">Vidéo 5 - Tester les champs de formulaire</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-5-tester-les-champs-de-formulaire" class="nav-link text-muted">Regarder la vidéo 5 : Tester les champs de formulaire</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-6-verifier-le-nom-accessible-des-liens-et-des-boutons" class="nav-link text-muted">Vidéo 6 - Vérifier le nom accessible des liens et des boutons</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-6-verifier-les-noms-accessibles-des-liens-et-boutons" class="nav-link text-muted">Regarder la vidéo 6 : Vérifier les noms accessibles des liens et boutons</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-7-controler-les-alternatives-textuelles-des-images" class="nav-link text-muted">Vidéo 7 - Contrôler les alternatives textuelles des images</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-7-tester-les-alternatives-textuelles-des-images" class="nav-link text-muted">Regarder la vidéo 7 : Tester les alternatives textuelles des images</a></li></ul></li><li class="nav-item position-relative">
+            <a href="#video-8-verifier-les-messages-et-les-changements-detat" class="nav-link text-muted">Vidéo 8 — Vérifier les messages et les changements d’état</a>
+            <ul><li class="nav-item position-relative">
+            <a href="#regarder-la-video-8-tester-les-messages-et-changements-detat" class="nav-link text-muted">Regarder la vidéo 8 : Tester les messages et changements d’état</a></li></ul></li></ul></li><li class="nav-item position-relative">
+            <a href="#comment-utiliser-ces-videos-dans-un-audit" class="nav-link text-muted">Comment utiliser ces vidéos dans un audit ?</a></li><li class="nav-item position-relative">
+            <a href="#pour-aller-plus-loin" class="nav-link text-muted">Pour aller plus loin</a></li>
+      </ul>
+    </nav>
+            </div>
+          </div>
+        
+      </div>
+    </div>
+    
+
+<footer id="footer" class="o-footer" role="contentinfo" tabindex="-1">
+  <div class="container-lg">
+<nav class="py-2" role="navigation" aria-label="Navigation du pied de page">
+      <ul class="nav align-items-center flex-column flex-sm-row"><li class="nav-item">
+            <a href="/fr/contact/" class="nav-link">
+  Contact
+</a>
+          </li><li class="nav-item">
+            <a href="/fr/a-propos/" class="nav-link">
+  À propos
+</a>
+          </li><li class="nav-item">
+            <a href="/feed-fr.xml" class="nav-link">
+  Flux rss
+</a>
+          </li><li class="nav-item">
+            <a href="/fr/accessibilite/" class="nav-link">
+  Accessibilité : partiellement conforme
+</a>
+          </li><li class="nav-item">
+            <a href="https://a11y-guidelines-orange.netlify.app/fr/" class="nav-link">
+  Pré-version sur Netlify
+</a>
+          </li><li class="nav-item">
+          <a href="https://www.netlify.com" class="nav-link" title="Déploiements sur Netlify">
+            <img src="https://www.netlify.com/assets/badges/netlify-badge-color-accent.svg" alt="Déploiements sur Netlify" width="89" height="40">
+          </a>
+        </li>
+        <li class="nav-item ms-sm-auto">
+          <a href="https://github.com/Orange-OpenSource/a11y-guidelines/issues/new?title=File%20path%20:%20'./src/fr/articles/tuto-nvda.md'" class="nav-link" rel="noopener noreferrer" target="_blank" title="Signaler une erreur sur GitHub (nouvelle fenêtre)">
+            Signaler une erreur sur GitHub<span class="visually-hidden">&nbsp;(nouvelle fenêtre)</span><svg width="16" height="16" class="ms-1" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><path class="cls-1" d="M374.908,308.958L600,309V109L921.719,430.9a74.988,74.988,0,0,1,0,106.044L600,859V659H325A150.027,150.027,0,0,0,175,809v81C98.941,830.528,50,737.929,50,633.891,50,454.436,195.466,308.958,374.908,308.958Z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+    <nav role="navigation" class="back-to-top" aria-label="Retour en haut de page">
+      <a href="#top" class="back-to-top-link btn btn-icon btn-outline-secondary" title="Retour en haut de page">
+        <span class="visually-hidden">Retour en haut de page</span>
+      </a>
+    </nav>
+    <script src="/assets/vendors/tarteaucitronjs/tarteaucitron.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    
+    
+      <script src="https://cdn.jsdelivr.net/npm/boosted@5.3.8/dist/js/boosted.bundle.min.js" integrity="sha384-lSjE7ZAWc1Wiua5r2jyHbPL07FiKkHPWCXugD3qTq4o4M4YZQzLTrDF1CXrjxU/m" crossorigin="anonymous"></script>
+    
+    
+      <script src="/assets/vendors/highlightjs/highlight.js"></script>
+    
+    <script>
+      const Application = {
+        lang: "fr",
+        vendors: {
+          highlightJS: true,
+          highlightTitle: true
+        }
+      }
+    </script>
+    <script src="/assets/script.js"></script><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="/assets/able-player/ableplayer.min.js"></script><script>
+      var tarteaucitronForceLanguage = "fr"
+      var tarteaucitronConfig = {"privacyUrl":"","hashtag":"#cookie-consent","cookieName":"cookie-consent","orientation":"bottom","bodyPosition":"top","showAlertSmall":false,"cookieslist":true,"adblocker":false,"showIcon":false,"AcceptAllCta":true,"highPrivacy":true,"handleBrowserDNTRequest":false,"removeCredit":false,"moreInfoLink":true,"useExternalCss":true,"readmoreLink":"/cookiespolicy","mandatory":false};
+      tarteaucitronConfig.readmoreLink = Application.lang === "fr" ? "/fr/a-propos/#gestion-des-cookies" : "/en/about/#cookie-management";
+      tarteaucitron.init(tarteaucitronConfig);var dataLayer = [{
+          'site_name': 'accessibility-guidelines',
+          'phase': 'prod'
+        }];
+        tarteaucitron.user.googletagmanagerId = "GTM-N3M5VXS";
+        (tarteaucitron.job = tarteaucitron.job || []).push('googletagmanager');docsearch({"appId":"QML88ZHQMQ","apiKey":"92e5543d97d72ef6a3ba61b241a75b19","indexName":"a11y-guidelines-orange","container":"#search-input","searchParameters":{"facetFilters":["language:fr"],"attributesToHighlight":["title","content"]},"placeholder":"Rechercher sur le site","translations":{"button":{"buttonText":"Rechercher sur le site","buttonAriaLabel":"Rechercher sur le site"},"modal":{"searchBox":{"resetButtonTitle":"Effacer la recherche","resetButtonAriaLabel":"Effacer la recherche","cancelButtonText":"Annuler","cancelButtonAriaLabel":"Annuler","searchInputLabel":"Rechercher sur le site"},"startScreen":{"recentSearchesTitle":"Récent","noRecentSearchesText":"Aucune recherche récente","saveRecentSearchButtonTitle":"Sauvegarder cette recherche","removeRecentSearchButtonTitle":"Supprimer cette recherche de l'historique","favoriteSearchesTitle":"Favoris","removeFavoriteSearchButtonTitle":"Supprimer cette recherche des favoris"},"errorScreen":{"titleText":"Impossible de récupérer les résultats","helpText":"Vous devriez peut-être vérifier votre connexion réseau."},"footer":{"selectText":"pour sélectionner","selectKeyAriaLabel":"La touche Entrée","navigateText":"pour naviguer","navigateUpKeyAriaLabel":"Flèche du haut","navigateDownKeyAriaLabel":"Flèche du bas","closeText":"pour fermer","closeKeyAriaLabel":"La touche échap","searchByText":"Recherché par"},"noResultsScreen":{"noResultsText":"Aucun résultat pour","suggestedQueryText":"Essayez de rechercher","reportMissingResultsText":"Vous pensez que cette recherche devrait renvoyer des résultats ?","reportMissingResultsLinkText":"Faites le nous savoir."}}},"debug":false});
+    </script>
+    <div hidden>Lien pour ancrage</div>
+    <!--  This file is part of a11y-guidelines | Our vision of mobile & web accessibility guidelines and best practices, with valid/invalid examples. Copyright (C) 2016 - 2026 Orange SA. See the Creative Commons Legal Code Attribution-ShareAlike 3.0 Unported License for more details (LICENCE file). -->
+
+  </body>
+</html>

@@ -4,12 +4,20 @@
   <subtitle>Les derniers articles en français</subtitle>
   <link href="https://a11y-guidelines.orange.com/feed-fr.xml" rel="self"/>
   <link href="https://a11y-guidelines.orange.com/"/>
-  <updated>2026-11-24T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <id>https://a11y-guidelines.orange.com/</id>
   <author>
     <name>a11yguideline Orange</name>
     <email>accessibility.group@orange.com</email>
   </author>
+  
+  <entry>
+    <title>Tester l’accessibilité d’un site web avec NVDA</title>
+    <link href="https://a11y-guidelines.orange.com/fr/articles/tuto-nvda/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <id>https://a11y-guidelines.orange.com/fr/articles/tuto-nvda/</id>
+    <content xml:lang="fr" type="html">Apprenez à utiliser NVDA pour tester l’accessibilité d’un site web grâce à 8 vidéos pratiques</content>
+  </entry>
   
   <entry>
     <title>L&#39;attribut aria-live et le rôle alert</title>
