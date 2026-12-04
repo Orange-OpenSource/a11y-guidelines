@@ -48,7 +48,7 @@ Cette première vidéo accompagne les premiers pas : téléchargement, installat
 
 Une fois NVDA installé, vous pouvez le lancer avec le raccourci <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>, lorsque celui-ci est disponible sur votre configuration.
 
-Pour obtenir une version actuelle du logiciel, utilisez la [page de téléchargement de NV Access](https://www.nvaccess.org/download/). La démonstration vidéo peut présenter des écrans différents de ceux de la version que vous installez.
+Pour obtenir la version la plus récente du logiciel, utilisez la <a href="https://www.nvaccess.org/download/" hreflang="en">page de téléchargement de NV Access (en)</a>. La démonstration vidéo peut présenter des écrans différents de ceux de la version que vous installez.
 
 #### Regarder la vidéo 1 : Installer NVDA
 
