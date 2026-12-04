@@ -2,7 +2,7 @@
 title: "Tester l’accessibilité d’un site web avec NVDA"
 abstract: "Apprenez à utiliser NVDA pour tester l’accessibilité d’un site web grâce à 8 vidéos pratiques"
 titleBeforeTag: true
-date: "2026-11-17"
+date: "2026-12-07"
 tags:
   - web
   - beginner
@@ -24,11 +24,11 @@ js:
 
 ## Pourquoi utiliser NVDA pour tester un site web ?
 
-NVDA (*<span lang="en">NonVisual Desktop Access</span>*) est un lecteur d’écran gratuit et libre, disponible sur Windows. Il permet notamment de parcourir une page web et de restituer vocalement les contenus, les noms et rôles des composants, ainsi que certaines informations sur leur état.
+NVDA (*<span lang="en">NonVisual Desktop Access</span>*) est un lecteur d’écran gratuit et libre, disponible pour Windows. Il permet notamment de parcourir une page web et de restituer vocalement les contenus, les noms et rôles des composants, ainsi que certaines informations sur leur état.
 
 Pour un auditeur ou une auditrice en accessibilité numérique, NVDA constitue un outil de test précieux : il aide à vérifier ce qu’une personne utilisant un lecteur d’écran peut percevoir et les interactions qu’elle peut réaliser sur un site. Un bouton est-il correctement annoncé ? Un champ de formulaire possède-t-il un nom accessible et pertinent ? Un message d’erreur est-il restitué ?
 
-**L’objectif de ce parcours n’est pas d’apprendre à utiliser NVDA au quotidien en tant que personne aveugle ou malvoyante.** Il est de présenter les fonctionnalités utiles aux professionnels qui souhaitent compléter leurs vérifications d’accessibilité par des tests avec un lecteur d’écran.
+**L’objectif de ce parcours n’est pas d’apprendre à utiliser NVDA au quotidien en tant que personne aveugle ou malvoyante, ** mais il est de présenter les fonctionnalités utiles aux professionnels qui souhaitent compléter leurs vérifications d’accessibilité par des tests avec un lecteur d’écran.
 
 Ces tests ne remplacent ni l’analyse du code, ni les autres contrôles d’accessibilité, ni les tests réalisés avec des personnes en situation de handicap. Ils permettent toutefois de repérer des problèmes qui peuvent passer inaperçus lors d’une vérification purement visuelle.
 
@@ -38,7 +38,7 @@ Vous aurez besoin d’un ordinateur sous Windows, de NVDA et d’un navigateur w
 
 Dans les raccourcis présentés, la touche `NVDA` désigne généralement <kbd>Inser</kbd> ou <kbd>Verr. maj</kbd>, selon la configuration du lecteur d’écran. L’interface et certains réglages peuvent avoir évolué depuis l’enregistrement des vidéos : pour les instructions les plus récentes, consultez le [guide d’utilisation officiel de NVDA en français](https://www.nvda.fr/doc/userGuide.html).
 
-Cet article a été rédigé le 12 mai 2025.
+Les vidéos ont été tournées il y a quelques mois, aussi, certaines informations ou fonctionnalités de NVDA ont pu évoluer ou être mises à jour.
 
 ## Le parcours vidéo
 
@@ -129,7 +129,7 @@ La vidéo montre comment des liens intitulés « Voir plus » peuvent disposer d
 
 La liste d’éléments de NVDA est réutilisée pour contrôler ces informations plus facilement.
 
-**À vérifier lors d’un test :** chaque lien ou bouton est-il identifiable, correctement annoncé et compréhensible dans son contexte ? Son rôle correspond-il à l’action attendue ?
+**À vérifier lors d’un test :** chaque lien ou bouton est-il identifiable, correctement annoncé et compréhensible, dans leurs contextes pour les liens ? Leurs rôles correspondent-ils à l’action attendue ?
 
 #### Regarder la vidéo 6 : Vérifier les noms accessibles des liens et boutons
 
