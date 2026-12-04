@@ -38,7 +38,7 @@ Vous aurez besoin d’un ordinateur sous Windows, de NVDA et d’un navigateur w
 
 Dans les raccourcis présentés, la touche `NVDA` désigne généralement <kbd>Inser</kbd> ou <kbd>Verr. maj</kbd>, selon la configuration du lecteur d’écran. L’interface et certains réglages peuvent avoir évolué depuis l’enregistrement des vidéos : pour les instructions les plus récentes, consultez le [guide d’utilisation officiel de NVDA en français](https://www.nvda.fr/doc/userGuide.html).
 
-Les vidéos ont été tournées il y a quelques mois, aussi, certaines informations ou fonctionnalités de NVDA ont pu évoluer ou être mises à jour.
+Les vidéos ont été tournées il y a quelques mois. Certaines informations ou fonctionnalités de NVDA ont donc pu évoluer ou être mises à jour.
 
 ## Le parcours vidéo
 
