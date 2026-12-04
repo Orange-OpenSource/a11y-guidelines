@@ -28,7 +28,7 @@ NVDA (*<span lang="en">NonVisual Desktop Access</span>*) est un lecteur d’écr
 
 Pour un auditeur ou une auditrice en accessibilité numérique, NVDA constitue un outil de test précieux : il aide à vérifier ce qu’une personne utilisant un lecteur d’écran peut percevoir et les interactions qu’elle peut réaliser sur un site. Un bouton est-il correctement annoncé ? Un champ de formulaire possède-t-il un nom accessible et pertinent ? Un message d’erreur est-il restitué ?
 
-**L’objectif de ce parcours n’est pas d’apprendre à utiliser NVDA au quotidien en tant que personne aveugle ou malvoyante, ** mais il est de présenter les fonctionnalités utiles aux professionnels qui souhaitent compléter leurs vérifications d’accessibilité par des tests avec un lecteur d’écran.
+**L’objectif de ce parcours n’est pas d’apprendre à utiliser NVDA au quotidien en tant que personne aveugle ou malvoyante**,  mais il est de présenter les fonctionnalités utiles aux professionnels qui souhaitent compléter leurs vérifications d’accessibilité par des tests avec un lecteur d’écran.
 
 Ces tests ne remplacent ni l’analyse du code, ni les autres contrôles d’accessibilité, ni les tests réalisés avec des personnes en situation de handicap. Ils permettent toutefois de repérer des problèmes qui peuvent passer inaperçus lors d’une vérification purement visuelle.
 
