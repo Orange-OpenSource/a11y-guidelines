@@ -259,14 +259,16 @@ module.exports = async function (eleventyConfig) {
         }
 
         const $ = cheerio.load(content)
-        const permalinkSymbol = config.eleventy.markdownItAnchor.permalinkSymbol
 
         const items = []
 
         $(config.toc.selector.join(',')).each(function () {
+            const $heading = $(this).clone()
+            $heading.find('.header-anchor').remove()
+
             items.push({
                 id: $(this).attr('id'),
-                text: $(this).text().replace(permalinkSymbol, '').trim(),
+                text: $heading.text().trim(),
                 level: $(this)[0].name.substring(1)
             })
         })
