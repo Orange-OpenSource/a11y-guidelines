@@ -1,7 +1,7 @@
 ---
 title: "#a11y technical watch, October-November 2026"
 abstract: "#a11y anthology, October-November 2026"
-date: "2025-12-16"
+date: "2026-12-16"
 tags:
   - veille
 ---
@@ -19,15 +19,15 @@ Happy holidays, and see you next year!
 
 ## Accessibility in laws, standards, and recommendations
 
-- A look back at the first year of the EAA : https://tetralogical.com/blog/2026/11/12/eaa-year-one/
-- ADA Title II: Good for everyone : https://mn.gov/mnit/media/blog/?id=38-774677
-- Thoughts on WCAG 3 : https://tetralogical.com/blog/2026/10/15/wcag3/
-- Accessibility laws around the world : https://www.barrierbreak.com/digital-accessibility-laws-by-country/
+- A look back at the first year of the EAA: https://tetralogical.com/blog/2026/11/12/eaa-year-one/
+- ADA Title II: Good for everyone: https://mn.gov/mnit/media/blog/?id=38-774677
+- Thoughts on WCAG 3: https://tetralogical.com/blog/2026/10/15/wcag3/
+- Accessibility laws around the world: https://www.barrierbreak.com/digital-accessibility-laws-by-country/
 
 ## Accessibility implementation strategy
 
-- The atomic accessibility model : https://tarnoff.info/2026/10/19/atomic-accessibility-model/
-- Authoring tools xand more? ATAG and a11y: https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/
+- The atomic accessibility model: https://tarnoff.info/2026/10/19/atomic-accessibility-model/
+- Authoring tools and more? ATAG and a11y: https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/
 - User preferences and exclusion:
 https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/
 - Testing third-party components: https://www.dennisdeacon.com/accessibility/test-the-third-party-stuff-too-why-accessibility-testing-must-include-vendor-solutions/
@@ -45,25 +45,25 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Implementation Techniques
 
 - An accessible filtered menu: https://base-ui.com/blog/building-a-filterable-menu
-- Don’t confuse headings with large text : https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
-- An accessibility-focused verification code input : https://afixt.com/best-practices-for-mfa-input/
-- The timing of `aria-live` – interesting : https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
-- Accessible controls for destructive actions – a must-read : https://buttondown.com/access-ability/archive/practical-guidelines-for-making-destructive/
-- Dismissing a modal window or dialog – educational and comprehensive : https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog
-- The accessible inactive button – a deep dive : https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule
-- Caret navigation, CSS, and a11y : https://www.sarasoueidan.com/blog/caret-styling-accessibility/
-- A11y recommendations for LLM-based chats : https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/
-- Focus indicators: what you need to know : https://www.levelaccess.com/blog/focus-indicators-wcag-requirements-and-best-practices/
-- Closed captioning, real-time, AI—a comprehensive guide : https://www.levelaccess.com/blog/closed-captioning/
-- Exceptions to alt text requirements : https://tarnoff.info/2026/10/12/exceptions-to-1-1-1-when-the-alt-text-isnt-the-answer/
-- CAPTCHAs, logins, and a11y : https://www.barrierbreak.com/accessible-authentication/
+- Don’t confuse headings with large text: https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
+- An accessibility-focused verification code input: https://afixt.com/best-practices-for-mfa-input/
+- The timing of `aria-live` – interesting: https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
+- Accessible controls for destructive actions – a must-read: https://buttondown.com/access-ability/archive/practical-guidelines-for-making-destructive/
+- Dismissing a modal window or dialog – educational and comprehensive: https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog
+- The accessible inactive button – a deep dive: https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule
+- Caret navigation, CSS, and a11y: https://www.sarasoueidan.com/blog/caret-styling-accessibility/
+- A11y recommendations for LLM-based chats: https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/
+- Focus indicators: what you need to know: https://www.levelaccess.com/blog/focus-indicators-wcag-requirements-and-best-practices/
+- Closed captioning, real-time, AI—a comprehensive guide: https://www.levelaccess.com/blog/closed-captioning/
+- Exceptions to alt text requirements: https://tarnoff.info/2026/10/12/exceptions-to-1-1-1-when-the-alt-text-isnt-the-answer/
+- CAPTCHAs, logins, and a11y: https://www.barrierbreak.com/accessible-authentication/
 
 ## Insights and Experiences
 
-- There’s more to it than just contrast : https://a11ywithdiana.substack.com/p/we-spend-a-lot-of-time-checking-colour
-- The importance of design systems for a11y : https://tarnoff.info/2026/11/13/design-systems-are-accessibility-policy-now/
-- If an image is unnecessary, do without it : https://adrianroselli.com/2026/10/decorative-images.html
-- More on decorative images : https://meiert.com/blog/decorative-images/
+- There’s more to it than just contrast: https://a11ywithdiana.substack.com/p/we-spend-a-lot-of-time-checking-colour
+- The importance of design systems for a11y: https://tarnoff.info/2026/11/13/design-systems-are-accessibility-policy-now/
+- If an image is unnecessary, do without it: https://adrianroselli.com/2026/10/decorative-images.html
+- More on decorative images: https://meiert.com/blog/decorative-images/
 - Data-driven insights on 100 audits: https://blog.usablenet.com/dont-trust-the-number-understand-the-number-lessons-from-100-audits
 - Pop-ups without keyboard traps: https://contentforeveryone.substack.com/p/pop-ups-without-trapping-people
 - Captioned, but not always accessible: https://webaim.org/blog/captioned-doesnt-always-mean-accessible/
@@ -89,7 +89,7 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Artificial Intelligence (AI)
 
 - Feedback/case study on a generic accessibility-focused AI agent: https://blog.github.com/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/
-- Coding with AI: some reflections... : https://yatil.net/blog/band-aid-accessibility
+- Coding with AI: some reflections...: https://yatil.net/blog/band-aid-accessibility
 - Can AI generate accessible code? Limitations and obstacles: https://nicolas-steenhout.com/ai-makes-mistakes-even-when-it-knows-better/
 - Accessible content is better for AI: https://inclusionimpact.co/news/accessible-content-reduces-ai-costs-new-fundacion-once-study-finds/
 - AI adds to accessibility debt: https://cerovac.com/a11y/2026/11/accessibility-debt-is-now-ai-debt-and-it-needs-your-attention/

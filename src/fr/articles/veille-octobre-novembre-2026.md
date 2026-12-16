@@ -21,7 +21,7 @@ Bonnes fêtes et à l'année prochaine !
 
 - Retour sur un an d'EAA (en) : https://tetralogical.com/blog/2026/11/12/eaa-year-one/
 - L'ADA Title II, bon pour tous (en) : https://mn.gov/mnit/media/blog/?id=38-774677
-- Sentiment sur WCAG3 (en) :  / https://tetralogical.com/blog/2026/10/15/wcag3/
+- Sentiment sur WCAG3 (en) :  https://tetralogical.com/blog/2026/10/15/wcag3/
 - Les lois d'a11y dans le monde (en) : https://www.barrierbreak.com/digital-accessibility-laws-by-country/
 
 ## Stratégie de mise en accessibilité
@@ -38,13 +38,13 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 - Liens textuels a11y (en) : https://tetralogical.com/blog/2026/11/05/foundations-link-text/
 - Tester avec la dicté vocale Mac Voice Control (en) : https://blog.pope.tech/2026/08/31/speech-recognition-basics-setup-and-a-quick-table-demo/
 - Un outil de tests qui visualise les erreurs dans la page web (en) : https://github.com/AFixt/accessibility-highlighter
--Axe-core, Playright, Cucumber et ay (en) : https://www.maxdesign.com.au/articles/axe-core-playwright.html
+- Axe-core, Playwright, Cucumber et ay (en) : https://www.maxdesign.com.au/articles/axe-core-playwright.html
 - 10 tests d'a11y en agile (en) : https://silktide.com/blog/accessibility-testing-during-agile-sprints/
 - Les points bloquants (en) : https://www.dennisdeacon.com/accessibility/digital-accessibility-release-blockers-how-to-decide-what-stops-a-launch/
 
 ## Points techniques
 
-- Un menu filtrale a11y (en) : https://base-ui.com/blog/building-a-filterable-menu
+- Un menu filtrable a11y (en) : https://base-ui.com/blog/building-a-filterable-menu
 - Ne confondez pas titre et grand texts (en) : https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
 - Un vérificateur de code d'identification a11y (en) : https://afixt.com/best-practices-for-mfa-input/
 - Le timing d'aria-live, Intéressant (en) : https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
@@ -61,13 +61,13 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Retour d'expérience
 
 - Y'a pas que le contraste (en) : https://a11ywithdiana.substack.com/p/we-spend-a-lot-of-time-checking-colour
-- L'impo^rtance des design systems en a11y (en) : https://tarnoff.info/2026/11/13/design-systems-are-accessibility-policy-now/
+- L'importance des design systems en a11y (en) : https://tarnoff.info/2026/11/13/design-systems-are-accessibility-policy-now/
 - Si une image est inutile, faites sans (en) : https://adrianroselli.com/2026/10/decorative-images.html
 - Encore sur les images décoratives (en) : https://meiert.com/blog/decorative-images/
 - Retour chiffré sur 100 audits (en) : https://blog.usablenet.com/dont-trust-the-number-understand-the-number-lessons-from-100-audits
 - Pop-up sans piège clavier (en) : https://contentforeveryone.substack.com/p/pop-ups-without-trapping-people
 - Soustitré mais pas toujours a11y (en) : https://webaim.org/blog/captioned-doesnt-always-mean-accessible/
-- Relire ses soustitres et transcrits automatiques (en) : https://contentforeveryone.substack.com/p/auto-captions-and-transcripts-must
+- Relire ses sous-titres et transcrits automatiques (en) : https://contentforeveryone.substack.com/p/auto-captions-and-transcripts-must
 - Chat de partie-tierce et a11y (en) : https://www.dennisdeacon.com/accessibility/third-party-chatbots-and-accessibility-what-breaks-and-how-to-test-it/
  
 ## Appli mobile, web mobile
@@ -80,7 +80,7 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Aides techniques
 
 - 3 déficiences et les impacts web (en) : https://www.concordia.ca/cunews/offices/cco/ucs/articles/three-invisible-disabilities-you-may-not-know-exist.html
-- Rien ne vaut de vrai témoignages et ddémos d'utilisateurs (en) : https://nicolas-steenhout.com/disability-simulations-revisited/
+- Rien ne vaut de vrai témoignages et démos d'utilisateurs (en) : https://nicolas-steenhout.com/disability-simulations-revisited/
 - Le nom a11y pour les utilisateurs d'AT (en) : https://stiftelsenfunka.org/whats-up/news/accessible-names-from-a-user-perspective/
 
 ## Ergonomie, UI & UX
@@ -91,10 +91,10 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 
 - Rex sur un agent IA a11y générique (en) : https://blog.github.com/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/
 - Coder avec de l'IA, réflexions... : https://yatil.net/blog/band-aid-accessibility
-- L'IA peut elle ggénérer vdu code a11y, limites et freins (en) : https://nicolas-steenhout.com/ai-makes-mistakes-even-when-it-knows-better/
-- Du contenu a11y, c'est meiux pour les IA (en) : https://inclusionimpact.co/news/accessible-content-reduces-ai-costs-new-fundacion-once-study-finds/
+- L'IA peut-elle générer du code a11y, limites et freins (en) : https://nicolas-steenhout.com/ai-makes-mistakes-even-when-it-knows-better/
+- Du contenu a11y, c'est mieux pour les IA (en) : https://inclusionimpact.co/news/accessible-content-reduces-ai-costs-new-fundacion-once-study-finds/
 - L'IA rajoute de la dette en a11y (en) : https://cerovac.com/a11y/2026/11/accessibility-debt-is-now-ai-debt-and-it-needs-your-attention/
-- Une liste d'ingrédient a11y lorsqu'on tilise l'IA (en) : https://www.sheribyrnehaber.com/read-the-label-an-ai-ingredients-list-for-accessibility/
+- Une liste d'ingrédient a11y lorsqu'on utilise l'IA (en) : https://www.sheribyrnehaber.com/read-the-label-an-ai-ingredients-list-for-accessibility/
 - On peut tester avec de l'IA pour simuler un lecteur d'écran, mais... (en) : https://nicolas-steenhout.com/ai-screen-reader-testing/
 - Tester l'a11y avec l'IA, les faits (en) : https://junaidmasoodi.com/blog/can-ai-fix-web-accessibility-what-evidence-actually-says
 - IA et texte de remplacement  aux images, bonnes pratiques (en) : https://beaccessible.com/post/ai-image-descriptions/#How_to_Use_AI_Alt_Text_Responsibly
@@ -113,4 +113,4 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 
 - Interview d'un experte a11y chez Access42 : https://www.linkedin.com/pulse/interview-de-estelle-cossard-experte-accessibilit%C3%A9-num%C3%A9rique-ttiie/
 - 24 choses sympa en a11y, à lire (en) : https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/
-- L'a11y, c'est toujours aussi diificle (en) : https://www.sheribyrnehaber.com/we-made-room-for-disability-35000-years-ago-why-is-it-so-hard-now/
+- L'a11y, c'est toujours aussi difficile (en) : https://www.sheribyrnehaber.com/we-made-room-for-disability-35000-years-ago-why-is-it-so-hard-now/
