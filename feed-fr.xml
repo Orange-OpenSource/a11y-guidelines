@@ -4,12 +4,20 @@
   <subtitle>Les derniers articles en français</subtitle>
   <link href="https://a11y-guidelines.orange.com/feed-fr.xml" rel="self"/>
   <link href="https://a11y-guidelines.orange.com/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <id>https://a11y-guidelines.orange.com/</id>
   <author>
     <name>a11yguideline Orange</name>
     <email>accessibility.group@orange.com</email>
   </author>
+  
+  <entry>
+    <title>Veille #A11y Octobre-Novembre 2026</title>
+    <link href="https://a11y-guidelines.orange.com/fr/articles/veille-octobre-novembre-2026/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <id>https://a11y-guidelines.orange.com/fr/articles/veille-octobre-novembre-2026/</id>
+    <content xml:lang="fr" type="html">Florilèges de ressources en #A11y, Octobre-Novembre 2026</content>
+  </entry>
   
   <entry>
     <title>Tester l’accessibilité d’un site web avec NVDA</title>
