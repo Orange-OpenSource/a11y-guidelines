@@ -52,7 +52,7 @@ Pour obtenir la version la plus récente du logiciel, utilisez la <a href="https
 
 #### Regarder la vidéo 1 : Installer NVDA
 
-<video id="nvda-video-1" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-1" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_01_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_01_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -67,7 +67,7 @@ Vous apprendrez à accéder aux paramètres depuis le menu NVDA, ouvert avec `NV
 
 #### Regarder la vidéo 2 : Configurer NVDA
 
-<video id="nvda-video-2" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-2" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_02_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_02_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -84,7 +84,7 @@ La vidéo introduit enfin la *visionneuse de parole*. Cet outil affiche sous for
 
 #### Regarder la vidéo 3 : Naviguer au clavier avec NVDA
 
-<video id="nvda-video-3" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-3" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_03_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_03_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -99,7 +99,7 @@ La vidéo propose plusieurs vérifications concrètes : comparer les titres visi
 
 #### Regarder la vidéo 4 : Utiliser la liste d’éléments de NVDA
 
-<video id="nvda-video-4" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-4" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_04_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_04_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -116,7 +116,7 @@ La vidéo aborde également les informations d’autocomplétion associées à c
 
 #### Regarder la vidéo 5 : Tester les champs de formulaire
 
-<video id="nvda-video-5" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-5" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_05_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_05_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -133,7 +133,7 @@ La liste d’éléments de NVDA est réutilisée pour contrôler ces information
 
 #### Regarder la vidéo 6 : Vérifier les noms accessibles des liens et boutons
 
-<video id="nvda-video-6" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-6" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_06_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_06_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -155,7 +155,7 @@ Les démonstrations montrent notamment un visuel de produit, une promotion et un
 
 #### Regarder la vidéo 7 : Tester les alternatives textuelles des images
 
-<video id="nvda-video-7" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-7" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_07_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_07_fr.vtt" srclang="fr" label="Français" default>
 </video>
@@ -172,7 +172,7 @@ Un point important consiste à distinguer **l’état d’un composant**, annonc
 
 #### Regarder la vidéo 8 : Tester les messages et changements d’état
 
-<video id="nvda-video-8" data-able-player data-lang="fr" width="560" height="315" preload="metadata" playsinline>
+<video id="nvda-video-8" data-able-player data-lang="fr" data-heading-level="0" width="560" height="315" preload="metadata" playsinline>
   <source src="/fr/articles/videos/20251205_partie_08_reencode.mp4" type="video/mp4">
   <track kind="captions" src="/fr/articles/videos/20251205_partie_08_fr.vtt" srclang="fr" label="Français" default>
 </video>
