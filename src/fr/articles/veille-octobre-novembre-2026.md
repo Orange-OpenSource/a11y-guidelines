@@ -9,7 +9,7 @@ tags:
 # Veille accessibilité numérique Octobre-Novembre 2026
 
 En cette fin d'année, voici, bientôt, une arrivée attendue, le RGAA 5, youpi : https://access42.net/paris-web-2026-preparer-rgaa-5/.
-Les traditionnels calendriers de l'avent traitant plus ou moins d'accessiilité (a11y) :
+Les traditionnels calendriers de l'avent traitant plus ou moins d'accessibilité (a11y) :
 - https://www.24joursdeweb.fr/
 - (en) https://www.24a11y.com/
 - (en) https://www.htmhell.dev/adventcalendar/
@@ -36,7 +36,7 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Tester l’accessibilité
 
 - Liens textuels a11y (en) : https://tetralogical.com/blog/2026/11/05/foundations-link-text/
-- Tester avec la dicté vocale Mac Voice Control (en) : https://blog.pope.tech/2026/08/31/speech-recognition-basics-setup-and-a-quick-table-demo/
+- Tester avec la dictée vocale Mac Voice Control (en) : https://blog.pope.tech/2026/08/31/speech-recognition-basics-setup-and-a-quick-table-demo/
 - Un outil de tests qui visualise les erreurs dans la page web (en) : https://github.com/AFixt/accessibility-highlighter
 - Axe-core, Playwright, Cucumber et ay (en) : https://www.maxdesign.com.au/articles/axe-core-playwright.html
 - 10 tests d'a11y en agile (en) : https://silktide.com/blog/accessibility-testing-during-agile-sprints/
@@ -45,18 +45,18 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 ## Points techniques
 
 - Un menu filtrable a11y (en) : https://base-ui.com/blog/building-a-filterable-menu
-- Ne confondez pas titre et grand texts (en) : https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
+- Ne confondez pas titre et grand textes (en) : https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
 - Un vérificateur de code d'identification a11y (en) : https://afixt.com/best-practices-for-mfa-input/
-- Le timing d'aria-live, Intéressant (en) : https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
+- Le timing d'`aria-live`, Intéressant (en) : https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
 - Rcommandations poupr une action destructive a11y, à lire (en) : https://buttondown.com/access-ability/archive/practical-guidelines-for-making-destructive/
 - Annuler une fenêtre modale ou une dialog, pédagogique et complet (en) : https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog
 - Le boutn inactif a11y, histoire (en) ; https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule
 - Navigation au curseur, CSS et a11y (en) : https://www.sarasoueidan.com/blog/caret-styling-accessibility/
 - Recommandations a11y pour des chats LLM (en) : https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/
 - Indicateur de focus, ce qu'il faut savoir (en) : https://www.levelaccess.com/blog/focus-indicators-wcag-requirements-and-best-practices/
-- Soustitre,temps réel, IA, complet (en) : https://www.levelaccess.com/blog/closed-captioning/
+- Sous-titre, temps réel, IA, complet (en) : https://www.levelaccess.com/blog/closed-captioning/
 - Exception au texte de remplacement (en) : https://tarnoff.info/2026/10/12/exceptions-to-1-1-1-when-the-alt-text-isnt-the-answer/
-- Captcha, login et a11y (en) : https://www.barrierbreak.com/accessible-authentication/
+- CAPTCHA, login et a11y (en) : https://www.barrierbreak.com/accessible-authentication/
 
 ## Retour d'expérience
 
@@ -66,7 +66,7 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 - Encore sur les images décoratives (en) : https://meiert.com/blog/decorative-images/
 - Retour chiffré sur 100 audits (en) : https://blog.usablenet.com/dont-trust-the-number-understand-the-number-lessons-from-100-audits
 - Pop-up sans piège clavier (en) : https://contentforeveryone.substack.com/p/pop-ups-without-trapping-people
-- Soustitré mais pas toujours a11y (en) : https://webaim.org/blog/captioned-doesnt-always-mean-accessible/
+- Sous-titré mais pas toujours a11y (en) : https://webaim.org/blog/captioned-doesnt-always-mean-accessible/
 - Relire ses sous-titres et transcrits automatiques (en) : https://contentforeveryone.substack.com/p/auto-captions-and-transcripts-must
 - Chat de partie-tierce et a11y (en) : https://www.dennisdeacon.com/accessibility/third-party-chatbots-and-accessibility-what-breaks-and-how-to-test-it/
  
