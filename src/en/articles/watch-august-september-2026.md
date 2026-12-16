@@ -1,7 +1,11 @@
 ---
 title: "#a11y technical watch, August-September 2026"
 abstract: "#a11y anthology, August-September 2026"
+<<<<<<< HEAD
 date: "2026-10-15"
+=======
+date: "2026-10-19"
+>>>>>>> bc156cd2d4af1fde2376119b6b43a8080065ea38
 tags:
   - veille
 ---
@@ -9,7 +13,11 @@ tags:
 # Digital accessibility watch — August-September 2026
 
 As the new season begins, a new version of the RGAA (the French accessibility standard) is expected by the end of the year; it has been long-awaited. This article provides an overview (in French): https://www.temesis.com/blog/rgaa-5-quelles-evolutions-attendre-et-comment-vous-y-preparer/.
+<<<<<<< HEAD
 We also see the release of the French version of the WCAG 2.2 guidelines, along with the corresponding update to the French translation of WCAG 2.1: https://access42.net/mise-a-jour-traductions-wcag-w3c/.
+=======
+We also see the release of the French version of the WCAG 2.2 guidelines, along with the corresponding update to the French translation of WCAG 2.1 (fr): https://access42.net/mise-a-jour-traductions-wcag-w3c/.
+>>>>>>> bc156cd2d4af1fde2376119b6b43a8080065ea38
 Finally, the results of the WebAIM screen reader survey are out—always a highly informative resource: https://webaim.org/projects/screenreadersurvey11/.
 Happy reading!
 
@@ -43,7 +51,11 @@ Happy reading!
 - Testing and understanding 2.5.5 and 2.5.8 target size: https://www.digitala11y.com/how-to-test-touch-target-size-for-wcag-compliance/
 - Testing and understanding 3.3.3 Error suggestion: https://tarnoff.info/2026/07/27/a11y-101-3-3-3-error-suggestion/
 - Testing and understanding 3.3.4 Error prevention: https://tarnoff.info/2026/08/03/a11y-101-3-3-4-error-prevention/
+<<<<<<< HEAD
 - Testing and understanding 4.1.2 Name, role, value: https://tarnoff.info/2026/08/24/a11y-101-v4-1-2-name-role-value/
+=======
+- Testing and understanding 4.1.2 Name, role, value: https://tarnoff.info/2026/08/24/a11y-101-4-1-2-name-role-value/
+>>>>>>> bc156cd2d4af1fde2376119b6b43a8080065ea38
 - Testing and understanding 4.1.3 Status messages: https://tarnoff.info/2026/08/31/a11y-101-4-1-3-status-messages/
 - Testing and understanding 3.3.7 Redundant entry: https://tarnoff.info/2026/08/10/a11y-101-3-3-7-redundant-entry/
 - A GitHub scanner plugin for checking image alternatives: https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good/
@@ -71,7 +83,11 @@ Happy reading!
 - A framework for classifying and prioritizing accessibility errors—worth a try: https://link.springer.com/article/10.1007/s44523-026-00010-y
 - The Dunning–Kruger effect in accessibility: https://www.craigabbott.co.uk/blog/2026/the-dunning-kruger-effect-in-accessibility/
 - The accessibility expert as a “unicorn” (an impossible combination of skills)—can one person really do it all? https://a11ywithdiana.substack.com/p/will-the-web-accessibility-specialist
+<<<<<<< HEAD
 - Reflections and actionable insights based on the 2026 accessibility report for email markup—worth checking out, especially if you manage email: https://www.nicolas-hoffmann.net/source/1727-de-l-importance-de-rapports-comme-l-Accessibility-Report-2026-de-l-Email-Markup-Consortium.html
+=======
+- Reflections and actionable insights based on the 2026 accessibility report for email markup—worth checking out, especially if you manage email (fr): https://www.nicolas-hoffmann.net/source/1727-de-l-importance-de-rapports-comme-l-Accessibility-Report-2026-de-l-Email-Markup-Consortium.html
+>>>>>>> bc156cd2d4af1fde2376119b6b43a8080065ea38
 - Designing for motor impairments: https://tetralogical.com/blog/2026/08/19/designing-for-no-or-limited-mobility/
 - Beware of poor accessibility auditors (fr): https://www.copsae.fr/nimporte-qui-peut-pretendre-faire-audit-accessibilite-numerique/
 - A university reduces its accessibility errors by 90%: https://blog.pope.tech/2026/08/12/how-one-university-reduced-web-accessibility-errors-by-90/
@@ -106,7 +122,11 @@ Happy reading!
 - You can’t automate everything—a new installment: https://www.linkedin.com/pulse/automating-all-accessibility-testing-pipe-dream-nicolas-steenhout-118dc/
 - A promising AI agent for accessibility auditing—worth a look: https://arxiv.org/html/2609.09379v2
 - A perspective on using AI as a partner during an accessibility audit: https://onsman.com/using-ai-as-your-accessibility-testing-partner/
+<<<<<<< HEAD
 - AI for accessibility testing: underwhelming, but worth noting: https://cerovac.com/a11y/2026/07/promises-of-accessibility-complaiance/
+=======
+- AI for accessibility testing: underwhelming, but worth nothing: https://cerovac.com/a11y/2026/07/promises-of-accessibility-complaiance/
+>>>>>>> bc156cd2d4af1fde2376119b6b43a8080065ea38
 
 ## Resources
 
