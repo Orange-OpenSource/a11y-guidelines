@@ -48,9 +48,9 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 - Ne confondez pas titre et grand textes (en) : https://a11ywithdiana.substack.com/p/do-not-confuse-a-big-text-with-a
 - Un vérificateur de code d'identification a11y (en) : https://afixt.com/best-practices-for-mfa-input/
 - Le timing d'`aria-live`, Intéressant (en) : https://www.maxdesign.com.au/articles/aria-live-timing.html#ref-politeannouncements
-- Rcommandations poupr une action destructive a11y, à lire (en) : https://buttondown.com/access-ability/archive/practical-guidelines-for-making-destructive/
-- Annuler une fenêtre modale ou une dialog, pédagogique et complet (en) : https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog
-- Le boutn inactif a11y, histoire (en) ; https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule
+- Recommandations pour une action destructive a11y, à lire (en) : https://buttondown.com/access-ability/archive/practical-guidelines-for-making-destructive/
+- Annuler une fenêtre modale ou une `dialog`, pédagogique et complet (en) : https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog
+- Le bouton inactif a11y, histoire (en) ; https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule
 - Navigation au curseur, CSS et a11y (en) : https://www.sarasoueidan.com/blog/caret-styling-accessibility/
 - Recommandations a11y pour des chats LLM (en) : https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/
 - Indicateur de focus, ce qu'il faut savoir (en) : https://www.levelaccess.com/blog/focus-indicators-wcag-requirements-and-best-practices/
@@ -103,7 +103,7 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 
 - Guide open source sur les bonnes pratiques dans un projet a11y (en) : https://opensource.guide/accessibility-best-practices-for-your-project/
 - Faire un audit d'a11y, complet (en) ; https://vispero.com/resources/digital-accessibility-audit-checklist/
-- Le vidéos de Paris Web 2026 ; https://www.paris-web.fr/actualites/2026/10/les-videos-de-la-21e-edition-sont-disponibles
+- Les vidéos de Paris Web 2026 ; https://www.paris-web.fr/actualites/2026/10/les-videos-de-la-21e-edition-sont-disponibles
 - Un pense-bête a11y, pratique (en) : https://thewhale.cc/posts/accessibility-cheat-sheet
 - Dataviz a11y démos, jolis exemples (en) : https://accessibility-luxembourg.github.io/observatory_dataviz_demo/
 - A11y et dyslexie (en) : https://www.dennisdeacon.com/accessibility/dyslexia-digital-accessibility-design-beyond-compliance/
@@ -111,6 +111,6 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 
 ## Autres
 
-- Interview d'un experte a11y chez Access42 : https://www.linkedin.com/pulse/interview-de-estelle-cossard-experte-accessibilit%C3%A9-num%C3%A9rique-ttiie/
+- Interview d'une experte a11y chez Access42 : https://www.linkedin.com/pulse/interview-de-estelle-cossard-experte-accessibilit%C3%A9-num%C3%A9rique-ttiie/
 - 24 choses sympa en a11y, à lire (en) : https://www.24a11y.com/2026/24-accessibility-things-that-bring-me-joy/
 - L'a11y, c'est toujours aussi difficile (en) : https://www.sheribyrnehaber.com/we-made-room-for-disability-35000-years-ago-why-is-it-so-hard-now/
