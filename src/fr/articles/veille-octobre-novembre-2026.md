@@ -27,7 +27,7 @@ Bonnes fêtes et à l'année prochaine !
 ## Stratégie de mise en accessibilité
 
 - Le modèle atomique d'a11y (en) : https://tarnoff.info/2026/10/19/atomic-accessibility-model/
-- Authoring tools, ia? ATAG et a11y (en) : https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/
+- Authoring tools et plus ? ATAG et a11y (en) : https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/
 - User pref et exclusion (en) :
 https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/
 - Tester les choses tierce-parties aussi (en) : https://www.dennisdeacon.com/accessibility/test-the-third-party-stuff-too-why-accessibility-testing-must-include-vendor-solutions/
