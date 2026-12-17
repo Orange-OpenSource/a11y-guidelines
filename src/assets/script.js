@@ -224,7 +224,7 @@ function manageEventTabPan() {
   function syncAriaCurrent() {
     toc.querySelectorAll("a").forEach(function (link) {
       if (link.classList.contains("active")) {
-        link.setAttribute("aria-current", "true");
+        link.setAttribute("aria-current", "location");
       } else {
         link.removeAttribute("aria-current");
       }
