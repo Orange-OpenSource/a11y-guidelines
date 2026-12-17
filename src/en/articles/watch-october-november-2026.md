@@ -72,7 +72,8 @@ https://ericwbailey.website/published/user-preferences-exclusion-and-understandi
 
 ## Mobile apps, mobile web
 
-- What we can learn from users with disabilities regarding mobile apps: https://www.closetothedoor.com/blog/what-mobile-development-can-learn-f- Inclusive Android Apps #11 - The problem of missing offline support: https://buttondown.com/inclusive-android-apps/archive/inclusive-android-apps-11-the-problem-of-missing-offline-support/
+- What we can learn from users with disabilities regarding mobile apps: https://www.closetothedoor.com/blog/what-mobile-development-can-learn-from-disabled-testers
+- Inclusive Android Apps #11 - The problem of missing offline support: https://buttondown.com/inclusive-android-apps/archive/inclusive-android-apps-11-the-problem-of-missing-offline-support/
 - Inclusive Android Apps #12 - The problem of holidays assuming one single calendar: https://buttondown.com/inclusive-android-apps/archive/inclusive-android-apps-12-the-problem-of-holidays-assuming-one-calendar/
 - New features on Android, presented in a video by Google: https://www.youtube.com/watch?v=lL7L6DiGeLc
 
