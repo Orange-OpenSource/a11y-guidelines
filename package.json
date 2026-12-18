@@ -40,7 +40,7 @@
     "string": "^3.3.3"
   },
   "dependencies": {
-    "ableplayer": "^5.0.0",
+    "ableplayer": "^5.1.0",
     "markdown-it-class": "^1.0.0",
     "tarteaucitronjs": "^1.38.0"
   }
