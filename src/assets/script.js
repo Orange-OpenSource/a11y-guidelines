@@ -160,106 +160,137 @@ function generateTabPan(listLanguage, id) {
 }
 
 function manageEventTabPan() {
-
-    function removeActiveClass() {
-        document.querySelectorAll('.languageinfo li button').forEach(function (item) {
-            item.classList.remove('active');
-            item.setAttribute('aria-selected', false);
-        });
-        document.querySelectorAll('.languageinfotab div').forEach(function (item) {
-            item.classList.remove('show');
-            item.classList.remove('active');
-            item.setAttribute('aria-hidden', true);
-        });
-    }
-
-    function addActiveClass(classLink, classDiv) {
-        document.querySelectorAll('.' + classLink + ' button').forEach(function (item) {
-            item.classList.add('active');
-            item.setAttribute('aria-selected', true);
-        });
-        document.querySelectorAll('.' + classDiv).forEach(function (item) {
-            item.classList.add('show');
-            item.classList.add('active');
-            item.setAttribute('aria-hidden', false);
-        })
-    }
-
-    document.querySelectorAll('.item-oc button').forEach(function (item) {
-
-        item.addEventListener("click", function () {
-
-            removeActiveClass();
-            addActiveClass('item-oc', 'objc');
-
-        });
+  function removeActiveClass() {
+    document
+      .querySelectorAll(".languageinfo li button")
+      .forEach(function (item) {
+        item.classList.remove("active");
+        item.setAttribute("aria-selected", false);
+      });
+    document.querySelectorAll(".languageinfotab div").forEach(function (item) {
+      item.classList.remove("show");
+      item.classList.remove("active");
+      item.setAttribute("aria-hidden", true);
     });
+  }
 
-    document.querySelectorAll('.item-s button').forEach(function (item) {
-
-        item.addEventListener("click", function () {
-
-            removeActiveClass();
-            addActiveClass('item-s', 'swift');
-
-        });
+  function addActiveClass(classLink, classDiv) {
+    document
+      .querySelectorAll("." + classLink + " button")
+      .forEach(function (item) {
+        item.classList.add("active");
+        item.setAttribute("aria-selected", true);
+      });
+    document.querySelectorAll("." + classDiv).forEach(function (item) {
+      item.classList.add("show");
+      item.classList.add("active");
+      item.setAttribute("aria-hidden", false);
     });
+  }
 
-    document.querySelectorAll('.item-sui button').forEach(function (item) {
-        item.addEventListener("click", function () {
-
-            removeActiveClass();
-            addActiveClass('item-sui', 'swiftui');
-
-        });
+  document.querySelectorAll(".item-oc button").forEach(function (item) {
+    item.addEventListener("click", function () {
+      removeActiveClass();
+      addActiveClass("item-oc", "objc");
     });
+  });
+
+  document.querySelectorAll(".item-s button").forEach(function (item) {
+    item.addEventListener("click", function () {
+      removeActiveClass();
+      addActiveClass("item-s", "swift");
+    });
+  });
+
+  document.querySelectorAll(".item-sui button").forEach(function (item) {
+    item.addEventListener("click", function () {
+      removeActiveClass();
+      addActiveClass("item-sui", "swiftui");
+    });
+  });
 }
+
+/* TOC scrollspy: keep aria-current in sync with the active class */
+(function () {
+  const toc = document.getElementById("toc");
+
+  // No table of contents on this page
+  if (!toc) {
+    return;
+  }
+
+  // Boosted scrollspy only toggles the "active" class on links.
+  // Mirror that state with aria-current for assistive technologies.
+  function syncAriaCurrent() {
+    toc.querySelectorAll("a").forEach(function (link) {
+      if (link.classList.contains("active")) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  // Fired by the scrollspy each time the active link changes
+  document.addEventListener("activate.bs.scrollspy", syncAriaCurrent);
+
+  // Handle a link that is already active on load
+  syncAriaCurrent();
+})();
 
 /* Filter bar */
 (function () {
-    const filtersbar = document.getElementById('filtersbar')
-    let tagText = '';
+  const filtersbar = document.getElementById("filtersbar");
+  let tagText = "";
 
-    if (!filtersbar) {
-        return
+  if (!filtersbar) {
+    return;
+  }
+
+  function activateFilterElement(dataAttributeValue) {
+    const el = filtersbar.querySelector(`[data-tag="${dataAttributeValue}"]`);
+    el.classList.add("active");
+    el.setAttribute("aria-current", "true");
+    tagText = el.innerText;
+    if (dataAttributeValue !== "all") {
+      el.focus();
     }
+  }
 
-    function activateFilterElement(dataAttributeValue) {
-        const el = filtersbar.querySelector(`[data-tag="${dataAttributeValue}"]`)
-        el.classList.add('active')
-        el.setAttribute('aria-current', 'true')
-        tagText = el.innerText
-        if (dataAttributeValue !== "all") {
-            el.focus();
-        }
+  const tagToFilter = new URL(window.location).searchParams.get("tag");
+
+  if (tagToFilter === null || tagToFilter === "all") {
+    activateFilterElement("all");
+    return;
+  }
+
+  activateFilterElement(tagToFilter);
+
+  const posts = document.querySelectorAll("[data-tags]");
+  let hiddenPosts = 0;
+
+  posts.forEach(function (post) {
+    if (!post.dataset.tags.includes(tagToFilter)) {
+      post.setAttribute("hidden", "");
+      hiddenPosts++;
     }
+  });
 
-    const tagToFilter = (new URL(window.location)).searchParams.get('tag')
-
-    if (tagToFilter === null || tagToFilter === 'all') {
-        activateFilterElement('all')
-        return
-    }
-
-    activateFilterElement(tagToFilter)
-
-    const posts = document.querySelectorAll('[data-tags]')
-    let hiddenPosts = 0
-
-    posts.forEach(function (post) {
-        if (!post.dataset.tags.includes(tagToFilter)) {
-            post.setAttribute('hidden', '')
-            hiddenPosts++
-        }
-    })
-
-    const locales = {
-        en: 'Articles for the theme ' + tagText + ' - Orange digital accessibility guidelines',
-        fr: 'Articles pour la thématique ' + tagText + ' - Recommandations accessibilité numérique Orange'
-    }
-    document.getElementById('filtersbar_counter').innerHTML = `${String(posts.length - hiddenPosts)}`
-    let title = `${String(posts.length - hiddenPosts)}` + ' ' + locales[Application.lang];
-    document.title = title;
+  const locales = {
+    en:
+      "Articles for the theme " +
+      tagText +
+      " - Orange digital accessibility guidelines",
+    fr:
+      "Articles pour la thématique " +
+      tagText +
+      " - Recommandations accessibilité numérique Orange",
+  };
+  document.getElementById("filtersbar_counter").innerHTML =
+    `${String(posts.length - hiddenPosts)}`;
+  let title =
+    `${String(posts.length - hiddenPosts)}` + " " + locales[Application.lang];
+  document.title = title;
 })();
 
 /* Filter docsearch */
