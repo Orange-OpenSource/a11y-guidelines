@@ -32,8 +32,9 @@ module.exports = async function (eleventyConfig) {
      * Copy Able Player assets (accessible media player)
      * Used for video and audio content with enhanced accessibility features
      */
-    eleventyConfig.addPassthroughCopy({'node_modules/ableplayer/build/ableplayer.min.css': 'assets/vendors/ableplayer/ableplayer.min.css'})
-    eleventyConfig.addPassthroughCopy({'node_modules/ableplayer/build/ableplayer.min.js': 'assets/vendors/ableplayer/ableplayer.min.js'})
+    eleventyConfig.addPassthroughCopy({
+      "node_modules/ableplayer/build/ableplayer.min.css": "assets/able-player/ableplayer.min.css",
+      "node_modules/ableplayer/build/ableplayer.min.js": "assets/able-player/ableplayer.min.js"});
 
     // Copy/paste all images and examples contents (they are not processed by 11ty. See the .eleventyignore file)
     eleventyConfig.addPassthroughCopy(`src/**/*.{${IMAGES_EXTENSIONS.join(',')}}`)
@@ -44,6 +45,7 @@ module.exports = async function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy(`src/en/articles/**/*.{html,css,js}`)
     eleventyConfig.addPassthroughCopy(`src/**/*.xlsx`)
     eleventyConfig.addPassthroughCopy(`src/**/*.{mp3,mp4}`)
+    eleventyConfig.addPassthroughCopy(`src/**/*.vtt`)
     eleventyConfig.addPassthroughCopy(`src/**/*.apk`)
     eleventyConfig.addPassthroughCopy(`src/**/*.pdf`)
 
@@ -257,14 +259,16 @@ module.exports = async function (eleventyConfig) {
         }
 
         const $ = cheerio.load(content)
-        const permalinkSymbol = config.eleventy.markdownItAnchor.permalinkSymbol
 
         const items = []
 
         $(config.toc.selector.join(',')).each(function () {
+            const $heading = $(this).clone()
+            $heading.find('.header-anchor').remove()
+
             items.push({
                 id: $(this).attr('id'),
-                text: $(this).text().replace(permalinkSymbol, '').trim(),
+                text: $heading.text().trim(),
                 level: $(this)[0].name.substring(1)
             })
         })

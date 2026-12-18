@@ -62,7 +62,8 @@ module.exports = {
       seeAll: 'See all posts'
     },
     headingsAnchor: {
-      label: 'Anchor link'
+      label: 'Anchor link',
+      directLink: 'Direct link to:'
     },
     backToTop: {
       label: 'Back to top'
@@ -130,7 +131,6 @@ module.exports = {
     tags: {
       componentExample: 'Exemple de composant',
       list : "Thématiques associées :",
-      componentExample: "Exemple de composant",
       mobile: 'Mobile',
       technicalArticle: 'Article technique',
       web: 'Web',
@@ -148,7 +148,8 @@ module.exports = {
       seeAll: 'Voir tous les articles'
     },
     headingsAnchor: {
-      label: 'Lien pour ancrage'
+      label: 'Lien pour ancrage',
+      directLink: 'Lien direct vers :'
     },
     backToTop: {
       label: 'Retour en haut de page'
