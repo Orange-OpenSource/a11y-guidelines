@@ -143,7 +143,7 @@
 	"themes": "Aides techniques",
 	"title": "S'assurer que d'autres aides techniques sont compatibles avec l'application",
 	"type": ["Test manuel"],
-	"tests": ["Activer une ou plusieurs aides techniques disponibles selon les plateformes, par exemple : Switch Access sur Android TV, guide vocal sur Samsung, guide vocal sur LG, etc."],
+	"tests": ["Activer une ou plusieurs aides techniques disponibles selon les plateformes, par exemple : Switch Access sur Android TV, contrôle vocal sur Samsung, etc."],
 	"verifier": ["Naviguer sur l'ensemble des écrans et vérifier que les fonctionnalités disponibles sont réalisables avec l'aide technique sélectionnée."],
 	"resultat": ["Il est possible de consulter l'ensemble des contenus présentés à l'écran","Toutes les fonctionnalités disponibles doivent être réalisables avec l'aide technique choisie."],
 	"exception": "",
