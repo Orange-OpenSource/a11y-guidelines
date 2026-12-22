@@ -101,17 +101,16 @@ Créer des listes en utilisant le style « liste » (à puces, numérotées ou �
 
 ## Images
 
-Décrire l’information portée par l’image dans le champ « description » des propriétés de l’image.
+Dans **Word pour Microsoft 365 sous Windows**, sélectionner l’image, ouvrir son menu contextuel (clic droit ou **Maj+F10**), puis choisir **Afficher le texte de remplacement**. Le volet **Texte de remplacement** s’ouvre. On peut aussi y accéder par **Format de l’image > Texte de remplacement**.
 
-- **Pour les images porteuses d’informations** : renseigner un texte de remplacement qui reprend le contenu informatif de l’image : **clic droit > Format de l’image > Texte de remplacement > champ « Description »**.
-- **Pour les images décoratives/illustratives** : ajouter un attribut <code>alt</code> vide ou nul (technique privilégiée), ou un <code>role='presentation'</code> ou <code>'none'</code> ou encore un attribut <code>aria-hidden='true'</code>.
-- **Pour les images informatives complexes** : rédiger un court texte de remplacement (champ « Description ») indiquant l’emplacement de la description détaillée. Celle-ci doit être équivalente à l’information transmise par l’image et doit être à proximité de l’image ou accessible via un lien.
-- **Pour les images « lien »** : Rédiger un texte de remplacement  (champ « Description ») qui décrit la fonction ou la destination du lien.
-- **Pour les graphiques ou schémas** : utiliser les composants Smart Art plutôt que des images ou une capture d’écran (menu **Insertion > Smart Art**). Le contenu informatif des graphiques doit être décrit dans le texte de remplacement (**Format de l’objet** ou **de l’image > Texte de remplacement > Description**).
+- **Image informative** : saisir dans le volet un texte court qui transmet l’information utile dans le contexte du document.
+- **Image décorative** : cocher **Marquer comme décoratif** dans le volet, sans saisir de texte de remplacement.
+- **Image complexe, graphique ou schéma** : résumer l’information principale. Donner l’équivalent détaillé à proximité de l’image ou via un lien explicite, par exemple sous la forme d’un tableau de données. Pour décrire un graphique ou un SmartArt entier, sélectionner son contour plutôt qu’un de ses éléments.
+- **Image utilisée comme lien** : indiquer la destination ou l’action du lien plutôt que de décrire l’apparence de l’image.
 
-<img alt="" src="/fr/contenu-et-communication/images/word_remplacement_fr.png" class="img-fluid" />
+Pour connaître les commandes d’une autre version, consulter [l’aide Microsoft sur le texte de remplacement](https://support.microsoft.com/fr-fr/accessibility/office-accessibility/add-alternative-text-to-a-shape-picture-chart-smartart-graphic-or-other-object).
 
-Important : si vous utilisez une option de disposition autre que « aligné sur le texte » (via un **clic droit sur l’image > renvoyer à la ligne automatiquement** ou le menu **Outils Image > Organiser**), l’image et le texte présent dans la description de l’image seront ignorés par certains lecteurs d’écran.
+Important : privilégier l’habillage **Aligné sur le texte**. Si l’image est flottante, certains lecteurs d’écran risquent de ne pas annoncer l’image ni son texte de remplacement.
 
 ## Contenus audio et vidéo 
 
