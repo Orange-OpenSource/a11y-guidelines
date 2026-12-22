@@ -2,7 +2,7 @@
 title: "Tester l'accessibilité d'une application TV"
 abstract: "Description des principaux outils et méthodes de tests pour évaluer rapidement l'accessibilité d'une application TV"
 titleBeforeTag: true
-date: "2027-01-01"
+date: "2026-12-22"
 tags:
   - beginner
 ---
